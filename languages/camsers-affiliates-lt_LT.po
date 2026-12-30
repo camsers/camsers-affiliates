@@ -1,0 +1,120 @@
+# Lithuanian translation. GPL-2.0-or-later.
+msgid ""
+msgstr "Project-Id-Version: Camsers Affiliates 1.0.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Domain: camsers-affiliates\nLanguage: lt_LT\nLanguage-Team: Lithuanian\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: camsers-affiliates.php:42
+msgid "Settings"
+msgstr "Nustatymai"
+
+#: camsers-affiliates.php:63
+msgid "When a page contains a Camsers webcam card, your browser connects to Camsers to load the embedded content. Camsers receives your IP address, browser request information, the selected category and the configured affiliate username. The embedded service may use cookies or other storage according to its own policies. Following a room link opens Camsers with an affiliate referral parameter. Site owners should review the Camsers service policies and adapt this text to their actual configuration and consent arrangements."
+msgstr "Kai puslapyje yra Camsers kameros kortelė, jūsų naršyklė prisijungia prie Camsers, kad įkeltų įterptą turinį. Camsers gauna jūsų IP adresą, naršyklės užklausos informaciją, pasirinktą kategoriją ir nustatytą partnerio vartotojo vardą. Įterpta paslauga gali naudoti slapukus ar kitas saugojimo priemones pagal savo taisykles. Paspaudus kambario nuorodą, Camsers atidaromas su partnerio rekomendacijos parametru. Svetainės savininkai turėtų peržiūrėti Camsers taisykles ir pritaikyti šį tekstą prie savo nustatymų bei sutikimų tvarkos."
+
+#: camsers-affiliates.php:70 camsers-affiliates.php:71 camsers-affiliates.php:172 camsers-affiliates.php:3
+msgid "Camsers Affiliates"
+msgstr "Camsers Affiliates"
+
+#: camsers-affiliates.php:116 camsers-affiliates.php:184
+msgid "Choose a webcam category and enter your Camsers username."
+msgstr "Pasirinkite kamerų kategoriją ir įrašykite savo Camsers vartotojo vardą."
+
+#: camsers-affiliates.php:174
+msgid "This plugin connects to the Camsers external service. Opening this settings page requests its webcam categories; publishing the shortcode lets visitors load a card directly from Camsers. Camsers is an adult service intended for adults only."
+msgstr "Šis įskiepis prisijungia prie išorinės Camsers paslaugos. Atidarius šį nustatymų puslapį, užklausiamos kamerų kategorijos; paskelbus trumpąjį kodą, lankytojai gali įkelti kortelę tiesiai iš Camsers. Camsers paslauga skirta tik suaugusiesiems."
+
+#: camsers-affiliates.php:176
+msgid "Affiliate program"
+msgstr "Partnerių programa"
+
+#: camsers-affiliates.php:177
+msgid "Service terms"
+msgstr "Paslaugos sąlygos"
+
+#: camsers-affiliates.php:178
+msgid "Privacy policy"
+msgstr "Privatumo politika"
+
+#: camsers-affiliates.php:181
+msgid "Add one Camsers webcam card to your site"
+msgstr "Įdėkite vieną Camsers kameros kortelę į savo svetainę"
+
+#: camsers-affiliates.php:182
+msgid "The card shows a webcam preview from your chosen category and displays LIVE when the performer is broadcasting. When visitors click Enter, Camsers uses your username to track the referral."
+msgstr "Kortelėje rodoma pasirinktos kategorijos kameros peržiūra, o modeliui transliuojant – žyma LIVE. Lankytojui paspaudus Enter, Camsers naudoja jūsų vartotojo vardą partnerio rekomendacijai priskirti."
+
+#: camsers-affiliates.php:185
+msgid "Save your changes."
+msgstr "Išsaugokite pakeitimus."
+
+#: camsers-affiliates.php:186
+msgid "Paste the shortcode into a Shortcode block on a page or in a widget area."
+msgstr "Įklijuokite trumpąjį kodą į puslapio trumpojo kodo bloką arba valdiklių sritį."
+
+#: camsers-affiliates.php:189
+msgid "Shortcode"
+msgstr "Trumpasis kodas"
+
+#: camsers-affiliates.php:191
+msgid "Copied!"
+msgstr "Nukopijuota!"
+
+#: camsers-affiliates.php:191
+msgid "Shortcode selected. Use your browser’s Copy command."
+msgstr "Trumpasis kodas pažymėtas. Nukopijuokite jį naršyklės kopijavimo komanda."
+
+#: camsers-affiliates.php:191
+msgid "Copy shortcode"
+msgstr "Kopijuoti trumpąjį kodą"
+
+#: camsers-affiliates.php:195
+msgid "Card width"
+msgstr "Kortelės plotis"
+
+#: camsers-affiliates.php:196
+msgid "The card fits the available space up to 480 px wide. To set a custom maximum between 240 and 480 px, use this example for a 265 px sidebar."
+msgstr "Kortelė prisitaiko prie laisvos vietos iki 480 px pločio. Norėdami nustatyti didžiausią plotį nuo 240 iki 480 px, naudokite šį 265 px šoninės juostos pavyzdį."
+
+#: camsers-affiliates.php:199
+msgid "One card per page."
+msgstr "Viena kortelė puslapyje."
+
+#: camsers-affiliates.php:199
+msgid "Place the shortcode in the page content or in a widget area. If it appears more than once on the same page, only the first card loads."
+msgstr "Įdėkite trumpąjį kodą į puslapio turinį arba valdiklių sritį. Jei tame pačiame puslapyje jis pasikartoja, įkeliama tik pirmoji kortelė."
+
+#: camsers-affiliates.php:202
+msgid "Camsers categories are currently unavailable. Reload this page to try again."
+msgstr "Camsers kategorijos šiuo metu nepasiekiamos. Įkelkite puslapį iš naujo ir bandykite dar kartą."
+
+#: camsers-affiliates.php:204
+msgid "Camsers has no webcam categories available yet."
+msgstr "Camsers dar nėra pasiekiamų kamerų kategorijų."
+
+#: camsers-affiliates.php:210
+msgid "Webcam category"
+msgstr "Kamerų kategorija"
+
+#: camsers-affiliates.php:213
+msgid "Choose a category"
+msgstr "Pasirinkite kategoriją"
+
+#: camsers-affiliates.php:215
+msgid "Current category"
+msgstr "Dabartinė kategorija"
+
+#: camsers-affiliates.php:224
+msgid "Camsers username"
+msgstr "Camsers vartotojo vardas"
+
+#: camsers-affiliates.php:227
+msgid "Use the username of your Camsers affiliate account."
+msgstr "Naudokite savo Camsers partnerio paskyros vartotojo vardą."
+
+#: camsers-affiliates.php:264
+msgid "Camsers webcam"
+msgstr "Camsers kamera"
+
+#: camsers-affiliates.php:5
+msgid "Embed one responsive Camsers webcam card with your chosen affiliate username."
+msgstr "Įterpkite vieną prisitaikančią Camsers kameros kortelę su pasirinktu partnerio vartotojo vardu."
+

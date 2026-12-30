@@ -1,0 +1,120 @@
+# Camsers Affiliates translation template. GPL-2.0-or-later.
+msgid ""
+msgstr "Project-Id-Version: Camsers Affiliates 1.0.0\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Domain: camsers-affiliates\n"
+
+#: camsers-affiliates.php:42
+msgid "Settings"
+msgstr ""
+
+#: camsers-affiliates.php:63
+msgid "When a page contains a Camsers webcam card, your browser connects to Camsers to load the embedded content. Camsers receives your IP address, browser request information, the selected category and the configured affiliate username. The embedded service may use cookies or other storage according to its own policies. Following a room link opens Camsers with an affiliate referral parameter. Site owners should review the Camsers service policies and adapt this text to their actual configuration and consent arrangements."
+msgstr ""
+
+#: camsers-affiliates.php:70 camsers-affiliates.php:71 camsers-affiliates.php:172 camsers-affiliates.php:3
+msgid "Camsers Affiliates"
+msgstr ""
+
+#: camsers-affiliates.php:116 camsers-affiliates.php:184
+msgid "Choose a webcam category and enter your Camsers username."
+msgstr ""
+
+#: camsers-affiliates.php:174
+msgid "This plugin connects to the Camsers external service. Opening this settings page requests its webcam categories; publishing the shortcode lets visitors load a card directly from Camsers. Camsers is an adult service intended for adults only."
+msgstr ""
+
+#: camsers-affiliates.php:176
+msgid "Affiliate program"
+msgstr ""
+
+#: camsers-affiliates.php:177
+msgid "Service terms"
+msgstr ""
+
+#: camsers-affiliates.php:178
+msgid "Privacy policy"
+msgstr ""
+
+#: camsers-affiliates.php:181
+msgid "Add one Camsers webcam card to your site"
+msgstr ""
+
+#: camsers-affiliates.php:182
+msgid "The card shows a webcam preview from your chosen category and displays LIVE when the performer is broadcasting. When visitors click Enter, Camsers uses your username to track the referral."
+msgstr ""
+
+#: camsers-affiliates.php:185
+msgid "Save your changes."
+msgstr ""
+
+#: camsers-affiliates.php:186
+msgid "Paste the shortcode into a Shortcode block on a page or in a widget area."
+msgstr ""
+
+#: camsers-affiliates.php:189
+msgid "Shortcode"
+msgstr ""
+
+#: camsers-affiliates.php:191
+msgid "Copied!"
+msgstr ""
+
+#: camsers-affiliates.php:191
+msgid "Shortcode selected. Use your browser’s Copy command."
+msgstr ""
+
+#: camsers-affiliates.php:191
+msgid "Copy shortcode"
+msgstr ""
+
+#: camsers-affiliates.php:195
+msgid "Card width"
+msgstr ""
+
+#: camsers-affiliates.php:196
+msgid "The card fits the available space up to 480 px wide. To set a custom maximum between 240 and 480 px, use this example for a 265 px sidebar."
+msgstr ""
+
+#: camsers-affiliates.php:199
+msgid "One card per page."
+msgstr ""
+
+#: camsers-affiliates.php:199
+msgid "Place the shortcode in the page content or in a widget area. If it appears more than once on the same page, only the first card loads."
+msgstr ""
+
+#: camsers-affiliates.php:202
+msgid "Camsers categories are currently unavailable. Reload this page to try again."
+msgstr ""
+
+#: camsers-affiliates.php:204
+msgid "Camsers has no webcam categories available yet."
+msgstr ""
+
+#: camsers-affiliates.php:210
+msgid "Webcam category"
+msgstr ""
+
+#: camsers-affiliates.php:213
+msgid "Choose a category"
+msgstr ""
+
+#: camsers-affiliates.php:215
+msgid "Current category"
+msgstr ""
+
+#: camsers-affiliates.php:224
+msgid "Camsers username"
+msgstr ""
+
+#: camsers-affiliates.php:227
+msgid "Use the username of your Camsers affiliate account."
+msgstr ""
+
+#: camsers-affiliates.php:264
+msgid "Camsers webcam"
+msgstr ""
+
+#: camsers-affiliates.php:5
+msgid "Embed one responsive Camsers webcam card with your chosen affiliate username."
+msgstr ""
+
